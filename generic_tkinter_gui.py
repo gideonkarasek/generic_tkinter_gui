@@ -1,6 +1,7 @@
 # ------------------------------------------
 # TKInter GUI
 # Author: Gideon Karasek
+# Created: ‎Wednesday, ‎August ‎17, ‎2022, ‏‎4:06:54 PM
 # Description: Creates a GUI using TKInter python library
 # ------------------------------------------
 
@@ -93,3 +94,4 @@ btn_exit = tk.Button(master=frm_exit_button, text='Done', command=force_quit)
 btn_exit.pack(padx=15, pady=5, anchor='s')
 
 window.mainloop()
+
